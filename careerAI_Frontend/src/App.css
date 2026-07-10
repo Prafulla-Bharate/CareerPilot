@@ -1,0 +1,80 @@
+﻿/* =============================================
+   GLOBAL APP STYLES – Deep Space Professional
+============================================= */
+
+/* Animated mesh background on the root element */
+#root {
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+/* Animated glowing orbs in the background */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+}
+
+body::before {
+  width: 600px;
+  height: 600px;
+  top: -150px;
+  left: -150px;
+  background: radial-gradient(circle, rgba(99,102,241,0.5) 0%, rgba(99,102,241,0) 70%);
+  animation: mesh-float 18s ease-in-out infinite;
+}
+
+body::after {
+  width: 500px;
+  height: 500px;
+  bottom: -100px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(139,92,246,0.4) 0%, rgba(6,182,212,0.2) 50%, rgba(6,182,212,0) 70%);
+  animation: mesh-float 22s ease-in-out infinite reverse;
+}
+
+@keyframes mesh-float {
+  0%, 100% { transform: translate(0%, 0%) scale(1); }
+  33%       { transform: translate(4%, -4%) scale(1.06); }
+  66%       { transform: translate(-3%, 3%) scale(0.96); }
+}
+
+/* Ensure all main content renders above the bg orbs */
+#root > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Page transition */
+.page-enter {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+/* Gradient shimmer utility */
+.shimmer-bg {
+  background: linear-gradient(
+    110deg,
+    rgba(255,255,255,0.03) 0%,
+    rgba(255,255,255,0.08) 45%,
+    rgba(255,255,255,0.03) 100%
+  );
+  background-size: 300% 100%;
+  animation: shimmer 2.5s linear infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}

@@ -6,6 +6,7 @@ __pycache__/
 *$py.class
 .Python
 .git.backend-backup/
+.git.frontend-backup/
 
 venv/
 .venv/
