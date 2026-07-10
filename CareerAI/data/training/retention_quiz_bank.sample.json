@@ -1,0 +1,40 @@
+{
+  "questions": [
+    {
+      "title": "HTTP Method for Partial Update",
+      "topic": "REST APIs",
+      "subtopic": "PATCH vs PUT",
+      "difficulty": "easy",
+      "question_text": "Which HTTP method is most appropriate for partially updating a user profile resource?",
+      "options": [
+        { "id": "a", "text": "GET" },
+        { "id": "b", "text": "PUT" },
+        { "id": "c", "text": "PATCH" },
+        { "id": "d", "text": "DELETE" }
+      ],
+      "correct_answer": "c",
+      "explanation": "PATCH is used for partial modifications to a resource. PUT typically replaces the full resource representation.",
+      "tags": ["rest", "http", "api", "patch", "put"],
+      "career_tracks": ["backend developer", "full stack developer"],
+      "is_active": true
+    },
+    {
+      "title": "SQL Aggregation Choice",
+      "topic": "Databases",
+      "subtopic": "GROUP BY",
+      "difficulty": "medium",
+      "question_text": "To get total sales amount per month from a sales table, which SQL clause is required with SUM(amount)?",
+      "options": [
+        { "id": "a", "text": "ORDER BY month" },
+        { "id": "b", "text": "GROUP BY month" },
+        { "id": "c", "text": "HAVING month" },
+        { "id": "d", "text": "LIMIT month" }
+      ],
+      "correct_answer": "b",
+      "explanation": "GROUP BY month groups rows by month so SUM(amount) is calculated per month instead of globally.",
+      "tags": ["sql", "group by", "aggregation", "databases"],
+      "career_tracks": ["data analyst", "data scientist", "backend developer"],
+      "is_active": true
+    }
+  ]
+}
